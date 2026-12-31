@@ -1,1 +1,90 @@
-style.css
+body {
+    margin: 0;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+}
+
+/* Heading */
+
+h1 {
+    text-align: center;
+    text-decoration: underline;
+    color: blue;
+    margin-bottom: 30px;
+}
+
+/* Table */
+
+.table-container {
+    max-width: 1000px;
+    margin: 0 auto 30px;
+}
+
+table {
+    width: 100%;
+    border: 2px solid blue;
+}
+
+th,
+td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid lightgray;
+}
+
+th {
+    color: white;
+
+}
+
+tr:nth-child(even) {
+
+}
+
+/* Buttons */
+
+.actions {
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 9px 16px;
+    color: white;
+}
+
+
+
+/* Form */
+
+form {
+    max-width: 420px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+}
+
+label {
+    display: inline-block;
+    width: 130px;
+}
+
+input,
+select {
+    padding: 8px;
+    border: 1px solid gray;
+    border-radius: 6px;
+}
+
+button {
+    padding: 10px 20px;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+
+
+
